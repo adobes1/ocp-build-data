@@ -9,9 +9,9 @@ content:
     - action: replace
       match: "ARG KERNEL_VERSION=''"
       replacement: "ARG KERNEL_VERSION='6.12.0-211.74.1.el10_2'"
-    #- action: replace
-    #  match: "ARG RT_KERNEL_VERSION=''"
-    #  replacement: "ARG RT_KERNEL_VERSION='6.12.0-211.7.1.el10_2'"
+    - action: replace
+      match: "ARG RT_KERNEL_VERSION=''"
+      replacement: "ARG RT_KERNEL_VERSION='6.12.0-211.74.1.el10_2'"
     git:
       branch:
         target: f94eab19542985889c77644971f4782971997e65
